@@ -1,10 +1,17 @@
 # Quantara brand assets
 
-The mark is **Hash Fingerprint Q**: a Q built from a ring of uneven segments (standing in for
-irregular hash bytes) with a tail crossing through, plus a small anchor dot. It's tied to a
+The mark is **Hash Fingerprint Q**: a Q whose ring is sixteen individual bars — standing in for
+irregular hash bytes — with a tail crossing through, plus a small anchor dot. It's tied to a
 specific fact, not a generic blockchain motif — every deployment gets a SHA-256
 `deployment_hash`, which the `quantara-core` README calls "the one real on-chain artifact in
 the MVP."
+
+Each bar starts on the same inner radius (so the ring silhouette always holds) and varies only
+in outer length (6–10 units, not the wild swing an earlier draft used), which is what keeps it
+reading as a ring instead of a starburst. That earlier draft — same idea, floating ticks with no
+shared inner edge — rendered as a starburst-with-a-wand at real size; caught by actually
+rasterizing it big, not by eyeballing the source. Worth remembering if this mark gets touched
+again: render it before trusting it.
 
 Colors: ink `#14161B`, paper/light `#F4F5F7`, accent (sparing use only) `#B5502A`.
 
@@ -25,11 +32,9 @@ Colors: ink `#14161B`, paper/light `#F4F5F7`, accent (sparing use only) `#B5502A
 
 ## Note on the favicon at 16–32px
 
-At browser-tab size the segmented ring reads as a plain circle with a diagonal stroke — closer
-to a magnifying-glass silhouette than a legible "Q." I checked this by actually rendering it
-rather than assuming it would scale, and it's still clean and unambiguous as a tab icon; it just
-isn't where the "hash fingerprint" idea reads. The full construction reads correctly from
-favicon-48 and the app icon on up.
+At browser-tab size the sixteen bars stay slightly spiky rather than fusing into a clean ring —
+still legible as a tab icon, just not where the "hash fingerprint" idea specifically reads. The
+full construction reads correctly from favicon-48 and the app icon on up.
 
 ## Regenerating
 
