@@ -8,6 +8,7 @@
 [![quantara-core CI](https://github.com/quantarahq/quantara-core/actions/workflows/ci.yml/badge.svg)](https://github.com/quantarahq/quantara-core/actions/workflows/ci.yml)
 [![quantara-web CI](https://github.com/quantarahq/quantara-web/actions/workflows/ci.yml/badge.svg)](https://github.com/quantarahq/quantara-web/actions/workflows/ci.yml)
 
+[Live preview](https://quantara-web.vercel.app) ·
 [quantara-core](https://github.com/quantarahq/quantara-core) ·
 [quantara-web](https://github.com/quantarahq/quantara-web) ·
 [quantara-toolkit](https://github.com/quantarahq/quantara-toolkit)
@@ -55,6 +56,10 @@ hidden. If something looks unfinished, it's called out on purpose, not by accide
 | **[quantara-toolkit](https://github.com/quantarahq/quantara-toolkit)** | Placeholder for a future Go CLI and execution runtime | 🟡 Placeholder, by design |
 
 ## Try it in five minutes
+
+The dashboard UI is live at **[quantara-web.vercel.app](https://quantara-web.vercel.app)** for a
+look at the interface, but it isn't wired to a running `quantara-core` backend, so pages that
+fetch data won't work there. For the real create → deploy → verify flow, run both locally:
 
 ```bash
 # 1. backend + database
