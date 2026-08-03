@@ -13,6 +13,10 @@ shared inner edge — rendered as a starburst-with-a-wand at real size; caught b
 rasterizing it big, not by eyeballing the source. Worth remembering if this mark gets touched
 again: render it before trusting it.
 
+Stroke weight is deliberately slim (4, tail 6) rather than chunky — a heavier first pass read
+more like a loading spinner than the "sixteen individual hash bytes" it's meant to evoke. The
+shared inner radius still holds the ring together even at this weight.
+
 Colors: ink `#14161B`, paper/light `#F4F5F7`, accent (sparing use only) `#B5502A`.
 
 ## Files
